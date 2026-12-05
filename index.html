@@ -1,11 +1,131 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <h1>keerthana</h1>
+
+<header>
+    <h2>My Portfolio</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <button onclick="toggleMenu()">☰</button>
+</header>
+
+<section id="home" class="home">
+    <h1>WELCOME TO MY PORTFOLIO</h1>
+    <h2>Hi, I'm <span>Keerthana Bonthala</span></h2>
+    <p>B.Tech Student | Aspiring IT Professional</p>
+    <a href="#about" class="btn">Know More</a>
+</section>
+
+<section id="about">
+    <h1>About Me</h1>
+    <div class="card">
+        <h2>Bonthala Keerthana</h2>
+        <p>I am pursuing B.Tech (CSD) at
+        Vaagdevi College of Engineering.</p>
+
+        <h3>Career Objective</h3>
+        <p>To be professionally associated with an
+        esteemed organization and accept challenges
+        in development and utilize my education
+        meaningfully to achieve organizational goals.</p>
+    </div>
+</section>
+
+<section id="education">
+    <h1>Educational Qualifications</h1>
+
+    <div class="card">
+        <h3>Graduation</h3>
+        <p>Vaagdevi College of Engineering</p>
+        <p>B.Tech (CSD) - Pursuing</p>
+    </div>
+
+    <div class="card">
+        <h3>Intermediate</h3>
+        <p>M.P.C - Telangana Board</p>
+        <p>Aggregate: 90%</p>
+    </div>
+
+    <div class="card">
+        <h3>SSC</h3>
+        <p>Board of Secondary Education</p>
+        <p>CGPA: 8.8</p>
+    </div>
+</section>
+
+<section id="skills">
+    <h1>My Skills</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>Computer Skills</h3>
+            <p>C Language</p>
+            <p>Python</p>
+            <p>Java</p>
+        </div>
+
+        <div class="card">
+            <h3>Personal Skills</h3>
+            <p>Commitment</p>
+            <p>Hardworking</p>
+            <p>Confidence</p>
+            <p>Problem Solving</p>
+        </div>
+
+        <div class="card">
+            <h3>Managerial Skills</h3>
+            <p>Good Communication</p>
+            <p>Time Management</p>
+            <p>Quick Learner</p>
+            <p>Team Work</p>
+            <p>Positive Strength</p>
+            <p>Self Confidence</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="languages">
+    <h1>Languages Known</h1>
+    <div class="card">
+        <p>English</p>
+        <p>Telugu</p>
+        <p>Hindi</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h1>Contact Me</h1>
+
+    <div class="card">
+        <p>Email: keerthanabonthala13@gmail.com</p>
+        <p>Mobile: 7702833948</p>
+
+        <h3>Declaration</h3>
+        <p>I hereby declare that the above given
+        information is true to my knowledge.</p>
+    </div>
+
+    
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio | Designed by Keerthana</p>
+</footer>
+
+<script src="script.js"></script>
+
 </body>
 </html>

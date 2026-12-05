@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #DCEEFF;
+    color: #263445;
+}
+
+/* Navigation */
+header {
+    background-color: #12345A;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+header h2 {
+    color: #8ED8FF;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+}
+
+nav a:hover {
+    color: #8ED8FF;
+}
+
+/* Home */
+.home {
+    background: linear-gradient(120deg, #12345A, #2876B9);
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.home h1 {
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.home h2 {
+    margin-bottom: 15px;
+}
+
+.home span {
+    color: #8ED8FF;
+}
+
+.home p {
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: white;
+    color: #12345A;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Sections */
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h1 {
+    color: #12345A;
+    margin-bottom: 30px;
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    padding: 28px;
+    margin: 20px auto;
+    max-width: 650px;
+    border-radius: 12px;
+    border-left: 5px solid #3298D4;
+    box-shadow: 0 4px 15px #12345A15;
+}
+
+.card h3 {
+    color: #2876B9;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 2;
+}
+
+/* Skills */
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.container .card {
+    flex: 1;
+    min-width: 200px;
+}
+
+/* Contact */
+#contact input,
+#contact textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #B5CDE0;
+    border-radius: 7px;
+}
+
+#contact textarea {
+    height: 100px;
+}
+
+#contact button {
+    background: #12345A;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background: #12345A;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile */
+header button {
+    display: none;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    header button {
+        display: block;
+        background: transparent;
+        color: white;
+        border: none;
+        font-size: 24px;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    nav a {
+        padding: 8px;
+    }
+
+    .home h1 {
+        font-size: 26px;
+    }
+}
